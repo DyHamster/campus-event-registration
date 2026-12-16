@@ -1,0 +1,30 @@
+name: Campus Events Lab 4 CI
+
+# Run on a push to the experiment branch or main, and on pull requests to main.
+on:
+  push:
+    branches: [main, lab4-analysis-testing]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Run all project tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      # Flask and QR dependencies enable the complete test suite.
+      - name: Install project dependencies
+        working-directory: ${{ hashFiles('Lab_4/project/requirements.txt') != '' && 'Lab_4/project' || '.' }}
+        run: python -m pip install -r requirements.txt
+      - name: Run unittest suite
+        working-directory: ${{ hashFiles('Lab_4/project/requirements.txt') != '' && 'Lab_4/project' || '.' }}
+        run: python -B -m unittest discover -s tests -v
