@@ -1,0 +1,24 @@
+{
+  "1": {
+    "CWE": "CWE-193",
+    "name": "容量值违反保持原值契约",
+    "File": "campus_events/event_input.py",
+    "Line": 144,
+    "At": "return value + 1",
+    "version": "injected",
+    "evidence": "valid_capacity(1) 返回 2。",
+    "injection": "I02",
+    "contract": "analyze/CrossHair/contracts.py:10"
+  },
+  "2": {
+    "CWE": "CWE-193",
+    "name": "票价违反保持原值契约",
+    "File": "campus_events/event_input.py",
+    "Line": 144,
+    "At": "return value + 1",
+    "version": "injected",
+    "evidence": "valid_price(0) 返回 1。",
+    "injection": "I02",
+    "contract": "analyze/CrossHair/contracts.py:18"
+  }
+}

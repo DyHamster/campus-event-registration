@@ -1,0 +1,100 @@
+{
+    "messages": [
+        {
+            "type": "warning",
+            "symbol": "redefined-outer-name",
+            "message": "Redefining name 'login' from outer scope (line 114)",
+            "messageId": "W0621",
+            "confidence": "UNDEFINED",
+            "module": "campus_events.cli",
+            "obj": "build_parser",
+            "line": 89,
+            "column": 4,
+            "endLine": 89,
+            "endColumn": 9,
+            "path": "campus_events/cli.py"
+        },
+        {
+            "type": "error",
+            "symbol": "undefined-variable",
+            "message": "Undefined variable 'undefined_text'",
+            "messageId": "E0602",
+            "confidence": "UNDEFINED",
+            "module": "campus_events.event_input",
+            "obj": "_text",
+            "line": 133,
+            "column": 8,
+            "endLine": 133,
+            "endColumn": 22,
+            "path": "campus_events/event_input.py"
+        },
+        {
+            "type": "error",
+            "symbol": "no-member",
+            "message": "Module 'zxingcpp' has no 'create_barcode' member",
+            "messageId": "E1101",
+            "confidence": "INFERENCE",
+            "module": "campus_events.qr_codes",
+            "obj": "qr_png",
+            "line": 20,
+            "column": 14,
+            "endLine": 20,
+            "endColumn": 34,
+            "path": "campus_events/qr_codes.py"
+        },
+        {
+            "type": "error",
+            "symbol": "no-member",
+            "message": "Module 'zxingcpp' has no 'BarcodeFormat' member",
+            "messageId": "E1101",
+            "confidence": "INFERENCE",
+            "module": "campus_events.qr_codes",
+            "obj": "qr_png",
+            "line": 20,
+            "column": 41,
+            "endLine": 20,
+            "endColumn": 60,
+            "path": "campus_events/qr_codes.py"
+        },
+        {
+            "type": "error",
+            "symbol": "no-member",
+            "message": "Module 'zxingcpp' has no 'read_barcodes' member",
+            "messageId": "E1101",
+            "confidence": "INFERENCE",
+            "module": "campus_events.qr_codes",
+            "obj": "read_qr",
+            "line": 32,
+            "column": 23,
+            "endLine": 32,
+            "endColumn": 42,
+            "path": "campus_events/qr_codes.py"
+        },
+        {
+            "type": "error",
+            "symbol": "no-member",
+            "message": "Module 'zxingcpp' has no 'BarcodeFormat' member",
+            "messageId": "E1101",
+            "confidence": "INFERENCE",
+            "module": "campus_events.qr_codes",
+            "obj": "read_qr",
+            "line": 33,
+            "column": 44,
+            "endLine": 33,
+            "endColumn": 63,
+            "path": "campus_events/qr_codes.py"
+        }
+    ],
+    "statistics": {
+        "messageTypeCount": {
+            "fatal": 0,
+            "error": 5,
+            "warning": 1,
+            "refactor": 0,
+            "convention": 0,
+            "info": 0
+        },
+        "modulesLinted": 29,
+        "score": 9.84009840098401
+    }
+}

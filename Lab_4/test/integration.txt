@@ -1,0 +1,6 @@
+test_waitlist_ticket_checkin_and_roster_export (test_web.CampusWebTest.test_waitlist_ticket_checkin_and_roster_export) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 5.280s
+
+OK

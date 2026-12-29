@@ -1,0 +1,55 @@
+test_initialization_preserves_existing_accounts (test_cli.CampusEventsCliTest.test_initialization_preserves_existing_accounts) ... ok
+test_invalid_credentials_cannot_enter_a_function (test_cli.CampusEventsCliTest.test_invalid_credentials_cannot_enter_a_function) ... ok
+test_login_does_not_create_a_database (test_cli.CampusEventsCliTest.test_login_does_not_create_a_database) ... ok
+test_plain_initialization_does_not_add_demo_users (test_cli.CampusEventsCliTest.test_plain_initialization_does_not_add_demo_users) ... ok
+test_role_access_matrix (test_cli.CampusEventsCliTest.test_role_access_matrix) ... ok
+test_blank_required_name (test_event_input.EventInputTest.test_blank_required_name) ... ok
+test_boolean_is_not_capacity (test_event_input.EventInputTest.test_boolean_is_not_capacity) ... ok
+test_capacity_one_past_sqlite_maximum (test_event_input.EventInputTest.test_capacity_one_past_sqlite_maximum) ... ok
+test_deadline_equal_to_start (test_event_input.EventInputTest.test_deadline_equal_to_start) ... ok
+test_duplicate_category_names (test_event_input.EventInputTest.test_duplicate_category_names) ... ok
+test_duplicate_session_names (test_event_input.EventInputTest.test_duplicate_session_names) ... ok
+test_incomplete_draft_is_allowed (test_event_input.EventInputTest.test_incomplete_draft_is_allowed) ... ok
+test_non_array_categories (test_event_input.EventInputTest.test_non_array_categories) ... ok
+test_non_object_root (test_event_input.EventInputTest.test_non_object_root) ... ok
+test_non_text_field_key (test_event_input.EventInputTest.test_non_text_field_key) ... ok
+test_pricing_below_zero (test_event_input.EventInputTest.test_pricing_below_zero) ... ok
+test_read_invalid_json (test_event_input.EventInputTest.test_read_invalid_json) ... ok
+test_read_invalid_utf8 (test_event_input.EventInputTest.test_read_invalid_utf8) ... ok
+test_sqlite_maximum_integer (test_event_input.EventInputTest.test_sqlite_maximum_integer) ... ok
+test_start_without_timezone (test_event_input.EventInputTest.test_start_without_timezone) ... ok
+test_unknown_string_field (test_event_input.EventInputTest.test_unknown_string_field) ... ok
+test_valid_draft_trims_name_and_normalizes_time (test_event_input.EventInputTest.test_valid_draft_trims_name_and_normalizes_time) ... ok
+test_zero_capacity (test_event_input.EventInputTest.test_zero_capacity) ... ok
+test_draft_review_publish_and_cancel (test_events_cli.EventWorkflowTest.test_draft_review_publish_and_cancel) ... ok
+test_incomplete_or_invalid_draft_cannot_be_published (test_events_cli.EventWorkflowTest.test_incomplete_or_invalid_draft_cannot_be_published) ... ok
+test_organizers_cannot_access_each_others_activities (test_events_cli.EventWorkflowTest.test_organizers_cannot_access_each_others_activities) ... ok
+test_upgrade_preserves_stage_one_accounts (test_events_cli.EventWorkflowTest.test_upgrade_preserves_stage_one_accounts) ... ok
+test_cancel_waitlist_does_not_release_a_confirmed_seat (test_registrations.RegistrationWorkflowTest.test_cancel_waitlist_does_not_release_a_confirmed_seat) ... ok
+test_concurrent_requests_compete_for_last_seat (test_registrations.RegistrationWorkflowTest.test_concurrent_requests_compete_for_last_seat) ... ok
+test_eligibility_category_and_exact_cutoff (test_registrations.RegistrationWorkflowTest.test_eligibility_category_and_exact_cutoff) ... ok
+test_event_cancel_closes_registration_without_promotion (test_registrations.RegistrationWorkflowTest.test_event_cancel_closes_registration_without_promotion) ... ok
+test_open_qualification_accepts_a_visitor (test_registrations.RegistrationWorkflowTest.test_open_qualification_accepts_a_visitor) ... ok
+test_promotion_skips_no_longer_eligible_candidate (test_registrations.RegistrationWorkflowTest.test_promotion_skips_no_longer_eligible_candidate) ... ok
+test_waitlist_fifo_and_independent_sessions (test_registrations.RegistrationWorkflowTest.test_waitlist_fifo_and_independent_sessions) ... ok
+test_audit_results_do_not_expose_ticket_code (test_reports.ReportingWorkflowTest.test_audit_results_do_not_expose_ticket_code) ... ok
+test_cross_organizer_exports_are_denied_and_audited (test_reports.ReportingWorkflowTest.test_cross_organizer_exports_are_denied_and_audited) ... ok
+test_export_matches_statistics_and_preserves_history (test_reports.ReportingWorkflowTest.test_export_matches_statistics_and_preserves_history) ... ok
+test_roster_search_casefolds_unicode_names_in_list_and_export (test_reports.ReportingWorkflowTest.test_roster_search_casefolds_unicode_names_in_list_and_export) ... ok
+test_check_in_scope_and_repeated_scan (test_tickets.TicketWorkflowTest.test_check_in_scope_and_repeated_scan) ... ok
+test_concurrent_verifications_record_one_check_in (test_tickets.TicketWorkflowTest.test_concurrent_verifications_record_one_check_in) ... ok
+test_event_cancellation_preserves_check_in_history (test_tickets.TicketWorkflowTest.test_event_cancellation_preserves_check_in_history) ... ok
+test_export_and_scan_png (test_tickets.TicketWorkflowTest.test_export_and_scan_png) ... ok
+test_issue_void_and_promotion (test_tickets.TicketWorkflowTest.test_issue_void_and_promotion) ... ok
+test_upgrade_backfills_only_confirmed_tickets (test_tickets.TicketWorkflowTest.test_upgrade_backfills_only_confirmed_tickets) ... ok
+test_approval_updates_catalog_and_csrf_is_required (test_web.CampusWebTest.test_approval_updates_catalog_and_csrf_is_required) ... ok
+test_catalog_visibility_and_filters (test_web.CampusWebTest.test_catalog_visibility_and_filters) ... ok
+test_login_preserves_chosen_session_through_account_and_retry (test_web.CampusWebTest.test_login_preserves_chosen_session_through_account_and_retry) ... ok
+test_waitlist_ticket_checkin_and_roster_export (test_web.CampusWebTest.test_waitlist_ticket_checkin_and_roster_export) ... ok
+test_exact_cents_and_sqlite_range (test_web_forms.WebPriceTest.test_exact_cents_and_sqlite_range) ... ok
+test_fractional_cent_cannot_disappear_through_decimal_rounding (test_web_forms.WebPriceTest.test_fractional_cent_cannot_disappear_through_decimal_rounding) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 51.252s
+
+OK

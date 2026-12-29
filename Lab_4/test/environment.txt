@@ -1,0 +1,16 @@
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+arm64
+Python 3.13.5 (v3.13.5:6cb20a219a8, Jun 11 2025, 12:23:45) [Clang 16.0.0 (clang-1600.0.26.6)]
+Flask 3.1.3
+Pillow 12.3.0
+zxing-cpp 3.2.2
+coverage 7.18.0
+pylint 4.2.0
+crosshair-tool 0.0.118
+hypothesis 6.177.0
+SQLite 3.49.1
+zxingcpp.BarcodeFormat True
+zxingcpp.create_barcode True
+zxingcpp.read_barcodes True

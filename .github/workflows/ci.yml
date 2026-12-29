@@ -1,0 +1,46 @@
+name: Campus Events CI
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: ${{ matrix.lab }} · unittest
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - lab: Lab 3
+            path: Lab_3/code
+          - lab: Lab 4
+            path: Lab_4/project
+    defaults:
+      run:
+        working-directory: ${{ matrix.path }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: ${{ matrix.path }}/requirements.txt
+      - run: python -m pip install -r requirements.txt
+      - run: python -B -m unittest discover -s tests -v
+
+  api:
+    name: Lab 5 · Docker and HTTP
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Lab_5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: docker build --platform linux/amd64 --network=none -t campus-lab5:local code
+      - run: python verify.py

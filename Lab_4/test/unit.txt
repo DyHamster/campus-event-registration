@@ -1,0 +1,23 @@
+test_blank_required_name (test_event_input.EventInputTest.test_blank_required_name) ... ok
+test_boolean_is_not_capacity (test_event_input.EventInputTest.test_boolean_is_not_capacity) ... ok
+test_capacity_one_past_sqlite_maximum (test_event_input.EventInputTest.test_capacity_one_past_sqlite_maximum) ... ok
+test_deadline_equal_to_start (test_event_input.EventInputTest.test_deadline_equal_to_start) ... ok
+test_duplicate_category_names (test_event_input.EventInputTest.test_duplicate_category_names) ... ok
+test_duplicate_session_names (test_event_input.EventInputTest.test_duplicate_session_names) ... ok
+test_incomplete_draft_is_allowed (test_event_input.EventInputTest.test_incomplete_draft_is_allowed) ... ok
+test_non_array_categories (test_event_input.EventInputTest.test_non_array_categories) ... ok
+test_non_object_root (test_event_input.EventInputTest.test_non_object_root) ... ok
+test_non_text_field_key (test_event_input.EventInputTest.test_non_text_field_key) ... ok
+test_pricing_below_zero (test_event_input.EventInputTest.test_pricing_below_zero) ... ok
+test_read_invalid_json (test_event_input.EventInputTest.test_read_invalid_json) ... ok
+test_read_invalid_utf8 (test_event_input.EventInputTest.test_read_invalid_utf8) ... ok
+test_sqlite_maximum_integer (test_event_input.EventInputTest.test_sqlite_maximum_integer) ... ok
+test_start_without_timezone (test_event_input.EventInputTest.test_start_without_timezone) ... ok
+test_unknown_string_field (test_event_input.EventInputTest.test_unknown_string_field) ... ok
+test_valid_draft_trims_name_and_normalizes_time (test_event_input.EventInputTest.test_valid_draft_trims_name_and_normalizes_time) ... ok
+test_zero_capacity (test_event_input.EventInputTest.test_zero_capacity) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.004s
+
+OK

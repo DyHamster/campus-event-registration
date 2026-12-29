@@ -1,0 +1,11 @@
+{
+  "1": {
+    "CWE": null,
+    "name": "截止时间后的重复提交会新增一条报名",
+    "File": "campus_events/registrations.py",
+    "Line": 105,
+    "At": "return ApplicationResult(self._get_owned(existing), existing=True)",
+    "version": "baseline",
+    "evidence": "匹配到有效记录时立即返回原报名。截止校验用于新申请，原记录重试符合既定幂等规则。"
+  }
+}

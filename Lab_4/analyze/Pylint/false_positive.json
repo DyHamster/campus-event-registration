@@ -1,0 +1,42 @@
+{
+  "1": {
+    "CWE": null,
+    "name": "no-member",
+    "File": "campus_events/qr_codes.py",
+    "Line": 20,
+    "At": "barcode = zxing.create_barcode(code, zxing.BarcodeFormat.QRCode)",
+    "version": "baseline",
+    "evidence": "zxing-cpp 3.2.2 的运行时模块具有该成员。test/environment.txt 和二维码集成测试均可核对。",
+    "reported_message": "Module 'zxingcpp' has no 'create_barcode' member"
+  },
+  "2": {
+    "CWE": null,
+    "name": "no-member",
+    "File": "campus_events/qr_codes.py",
+    "Line": 20,
+    "At": "barcode = zxing.create_barcode(code, zxing.BarcodeFormat.QRCode)",
+    "version": "baseline",
+    "evidence": "zxing-cpp 3.2.2 的运行时模块具有该成员。test/environment.txt 和二维码集成测试均可核对。",
+    "reported_message": "Module 'zxingcpp' has no 'BarcodeFormat' member"
+  },
+  "3": {
+    "CWE": null,
+    "name": "no-member",
+    "File": "campus_events/qr_codes.py",
+    "Line": 32,
+    "At": "barcodes = zxing.read_barcodes(",
+    "version": "baseline",
+    "evidence": "zxing-cpp 3.2.2 的运行时模块具有该成员。test/environment.txt 和二维码集成测试均可核对。",
+    "reported_message": "Module 'zxingcpp' has no 'read_barcodes' member"
+  },
+  "4": {
+    "CWE": null,
+    "name": "no-member",
+    "File": "campus_events/qr_codes.py",
+    "Line": 33,
+    "At": "image.convert(\"L\"), formats=zxing.BarcodeFormat.QRCode",
+    "version": "baseline",
+    "evidence": "zxing-cpp 3.2.2 的运行时模块具有该成员。test/environment.txt 和二维码集成测试均可核对。",
+    "reported_message": "Module 'zxingcpp' has no 'BarcodeFormat' member"
+  }
+}

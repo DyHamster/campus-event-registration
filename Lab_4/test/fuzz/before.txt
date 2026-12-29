@@ -1,0 +1,38 @@
+test_json_file (__main__.EventInputFuzzTest.test_json_file) ... ok
+test_python_mapping (__main__.EventInputFuzzTest.test_python_mapping) ... ERROR
+
+======================================================================
+ERROR: test_python_mapping (__main__.EventInputFuzzTest.test_python_mapping)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "Lab_4/test/fuzz_event_input.py", line 39, in test_python_mapping
+    @given(key=st.one_of(st.text(max_size=12), st.integers()), value=JSON_VALUES)
+               ^^^^^^^
+  File "site-packages/hypothesis/core.py", line 2416, in wrapped_test
+    raise the_error_hypothesis_found
+  File "Lab_4/test/fuzz_event_input.py", line 41, in test_python_mapping
+    check_mapping(key, value)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "Lab_4/test/fuzz_event_input.py", line 29, in check_mapping
+    parsed = parse_draft({"name": "摄影课", "kind": "讲座", key: value})
+             ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Lab_3/code/campus_events/event_input.py", line 35, in parse_draft
+    draft = _object(
+        source,
+        "活动",
+        ("name", "kind", "description", "eligibility", "sessions"),
+    )
+  File "Lab_3/code/campus_events/event_input.py", line 122, in _object
+    raise EventError(f"{field} 含未知字段：{', '.join(unknown)}。")
+                                            ~~~~~~~~~^^^^^^^^^
+TypeError: sequence item 0: expected str instance, int found
+Failing test case: test_python_mapping(
+    self=<__main__.EventInputFuzzTest testMethod=test_python_mapping>,
+    key=0,
+    value=None,  # or any other generated value
+)
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.569s
+
+FAILED (errors=1)

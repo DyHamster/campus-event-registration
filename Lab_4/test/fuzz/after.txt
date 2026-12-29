@@ -1,0 +1,7 @@
+test_json_file (__main__.EventInputFuzzTest.test_json_file) ... ok
+test_python_mapping (__main__.EventInputFuzzTest.test_python_mapping) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.670s
+
+OK

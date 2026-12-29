@@ -1,0 +1,12 @@
+{
+  "1": {
+    "CWE": null,
+    "name": "undefined-variable",
+    "File": "campus_events/event_input.py",
+    "Line": 133,
+    "At": "undefined_text.encode(\"utf-8\")",
+    "version": "injected",
+    "evidence": "Pylint E0602，引用的名称在作用域中没有定义。",
+    "injection": "I01"
+  }
+}

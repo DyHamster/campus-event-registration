@@ -1,0 +1,42 @@
+{
+  "1": {
+    "CWE": "CWE-682",
+    "name": "亚分精度经隐式舍入被接受",
+    "File": "campus_events/web/forms.py",
+    "Line": 100,
+    "At": "cents = value_in_yuan * 100",
+    "version": "baseline",
+    "evidence": "test_fractional_cent_cannot_disappear_through_decimal_rounding 在基线失败，修复后通过。",
+    "defect": "B02"
+  },
+  "2": {
+    "CWE": null,
+    "name": "文本校验引用未定义变量",
+    "File": "campus_events/event_input.py",
+    "Line": 133,
+    "At": "undefined_text.encode(\"utf-8\")",
+    "version": "injected",
+    "evidence": "有效草稿进入文本校验后，引用未定义名称。",
+    "injection": "I01"
+  },
+  "3": {
+    "CWE": "CWE-193",
+    "name": "容量与票价被加一",
+    "File": "campus_events/event_input.py",
+    "Line": 144,
+    "At": "return value + 1",
+    "version": "injected",
+    "evidence": "原值为 1 的容量变为 2，原值为 0 的免费票变为 1 分。",
+    "injection": "I02"
+  },
+  "4": {
+    "CWE": "CWE-682",
+    "name": "已取消场次显示一个剩余名额",
+    "File": "campus_events/rosters.py",
+    "Line": 55,
+    "At": "return 1",
+    "version": "injected",
+    "evidence": "对 cancelled 状态构造 SessionStats，available 从 0 变为 1。",
+    "injection": "I03"
+  }
+}

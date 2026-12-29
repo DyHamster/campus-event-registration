@@ -1,6 +1,53 @@
+# 系统、编辑器和本地配置
 .DS_Store
+._*
+__MACOSX/
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+
+# Python 环境、编译缓存和测试产物
+.venv/
+venv/
 __pycache__/
 *.py[cod]
-.venv/
-Lab_3/code/build/
-Lab_3/code/data/
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# 运行数据和导出文件
+*.sqlite*
+*.db
+*.db-*
+*.log
+/Lab_3/code/data/
+/Lab_4/project/data/
+/Lab_5/code/data/
+/Lab_5/evidence/*
+!/Lab_5/evidence/*.png
+/Lab_5/lab5-offline-judge/
+/Lab_5/report.html
+
+# 个人提交材料、课程原件和本地备份
+/*.zip
+/Lab_2_*/
+/Lab_4/实验4_*/
+/Lab_*/实验*.pdf
+/Lab_*/report.pdf
+/Lab_*/实验报告.md
+/Lab_5/report.md
+/Lab_5/*.yaml
+/Lab_4/project/.github/
+/Lab_4/test/coverage.json
+/Lab_4/test/ci/
+/Lab_1/chat.txt

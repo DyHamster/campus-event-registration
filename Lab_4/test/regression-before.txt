@@ -1,0 +1,54 @@
+test_non_text_field_key (test_event_input.EventInputTest.test_non_text_field_key) ... ERROR
+
+======================================================================
+ERROR: test_non_text_field_key (test_event_input.EventInputTest.test_non_text_field_key)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "Lab_4/project/tests/test_event_input.py", line 50, in test_non_text_field_key
+    parse_draft(self.source)
+    ~~~~~~~~~~~^^^^^^^^^^^^^
+  File "Lab_4/project/campus_events/event_input.py", line 35, in parse_draft
+    draft = _object(
+        source,
+        "活动",
+        ("name", "kind", "description", "eligibility", "sessions"),
+    )
+  File "Lab_4/project/campus_events/event_input.py", line 122, in _object
+    raise EventError(f"{field} 含未知字段：{', '.join(unknown)}。")
+                                            ~~~~~~~~~^^^^^^^^^
+TypeError: sequence item 0: expected str instance, int found
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (errors=1)
+test_fractional_cent_cannot_disappear_through_decimal_rounding (test_web_forms.WebPriceTest.test_fractional_cent_cannot_disappear_through_decimal_rounding) ... FAIL
+
+======================================================================
+FAIL: test_fractional_cent_cannot_disappear_through_decimal_rounding (test_web_forms.WebPriceTest.test_fractional_cent_cannot_disappear_through_decimal_rounding)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "Lab_4/project/tests/test_web_forms.py", line 23, in test_fractional_cent_cannot_disappear_through_decimal_rounding
+    with self.assertRaisesRegex(EventError, "两位小数"):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: EventError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (failures=1)
+test_roster_search_casefolds_unicode_names_in_list_and_export (test_reports.ReportingWorkflowTest.test_roster_search_casefolds_unicode_names_in_list_and_export) ... FAIL
+
+======================================================================
+FAIL: test_roster_search_casefolds_unicode_names_in_list_and_export (test_reports.ReportingWorkflowTest.test_roster_search_casefolds_unicode_names_in_list_and_export)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "Lab_4/project/tests/test_reports.py", line 125, in test_roster_search_casefolds_unicode_names_in_list_and_export
+    self.assertIn("Élodie", shown)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: 'Élodie' not found in '场次 #1 · 0 条报名记录\n'
+
+----------------------------------------------------------------------
+Ran 1 test in 1.705s
+
+FAILED (failures=1)
